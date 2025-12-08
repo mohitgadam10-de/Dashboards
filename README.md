@@ -3,9 +3,9 @@
 This project showcases a comprehensive Tableau-based analysis of bank loan data, focusing on portfolio performance, customer insights, defaulter risk and current vs. historical performance. Using real-world datasets from Kaggle, the dashboards help financial institutions identify patterns, assess risk, and make data-driven decisions.
 
 ## 📊 Live Tableau Dashboards
-### **1️⃣ Loan Performance & Customer Profiles: https://public.tableau.com/app/profile/sai.mohit.gadam4520/viz/BankLoanDashboards_17651600141220/1
-### **2️⃣ Defaulter Risk: An Analysis by Occupation and Income Bracket: https://public.tableau.com/app/profile/sai.mohit.gadam4520/viz/BankLoanDashboards_17651600141220/2
-### **3️⃣ Current vs. Historical Loan Insights: https://public.tableau.com/app/profile/sai.mohit.gadam4520/viz/BankLoanDashboards_17651600141220/3
+### 1️⃣ Loan Performance & Customer Profiles: https://public.tableau.com/app/profile/sai.mohit.gadam4520/viz/BankLoanDashboards_17651600141220/1
+### 2️⃣ Defaulter Risk: An Analysis by Occupation and Income Bracket: https://public.tableau.com/app/profile/sai.mohit.gadam4520/viz/BankLoanDashboards_17651600141220/2
+### 3️⃣ Current vs. Historical Loan Insights: https://public.tableau.com/app/profile/sai.mohit.gadam4520/viz/BankLoanDashboards_17651600141220/3
 
 ## 📁 Dataset Source
 
