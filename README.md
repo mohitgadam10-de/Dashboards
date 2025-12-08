@@ -31,6 +31,7 @@ Key attributes include:
 
 ## 🔑 Key Features & Insights
 **Dashboard 1️⃣: Loan Performance & Customer Profiles**
+
 A high-level overview of loan sales, customer demographics, income brackets, occupations, and loan type distribution.
 
 <img width="1910" height="997" alt="Loan perf and Customer Profiles" src="https://github.com/user-attachments/assets/a7634af4-468e-465c-a3b9-9b7009bf0fb4" />
@@ -42,7 +43,8 @@ A high-level overview of loan sales, customer demographics, income brackets, occ
 - 💵 Loan Types Split: Revolving loans vs. Cash loans visualized by proportional distribution.
 - 🔍 Deep Dive on High-Income Earners: Clear comparison of average loan per person vs. customer count across credit bins. Shows how credit behavior shifts within higher-income groups.
 
- **Dashboard 2️⃣: Defaulter Risk- An Analysis by Occupation & Income Bracket**
+**Dashboard 2️⃣: Defaulter Risk- An Analysis by Occupation & Income Bracket**
+
 A complete breakdown of default behavior, key demographic risk groups, and relationships between credit bins, income levels, and occupation.
 
 <img width="1900" height="997" alt="Defaulter Risk" src="https://github.com/user-attachments/assets/fc620cf2-663a-49dc-8aad-7c7965875b5e" />
@@ -57,7 +59,8 @@ A complete breakdown of default behavior, key demographic risk groups, and relat
 
 
 
- **Dashboard 3️⃣: Current vs. Historical Loan Insights**
+**Dashboard 3️⃣: Current vs. Historical Loan Insights**
+
 A comparative analysis of changes between previous and current loan datasets, showing trend shifts in customer profiles, loan behavior, and default-related KPIs.
 
 <img width="1907" height="989" alt="Current vs historical" src="https://github.com/user-attachments/assets/2691379b-aa56-46bb-af99-b12e01473d7d" />
