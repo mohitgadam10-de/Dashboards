@@ -16,8 +16,8 @@ The dataset includes two CSV files:
 - previous.csv — Historical loan performance (Active and Old customers)
 
 Key attributes include:
-- Customer demographics
-- Loan amount, rate, and purpose
+- Customer Demographics
+- Loan Amounts & Annuities
 - Payment behavior and overdue status
 - Default flags
 
